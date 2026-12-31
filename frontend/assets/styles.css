@@ -1,0 +1,380 @@
+/* GaitGuard Healthcare SaaS Design System */
+
+/* Smooth scrolling for homepage anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Full-bleed responsive top navigation bar on homepage */
+.gg-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.85rem 1.5rem;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.gg-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+}
+
+.gg-brand-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+}
+
+.gg-brand-sub {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #0f766e;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.gg-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.gg-nav-links a {
+    color: #334155;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: color 0.18s ease;
+}
+
+.gg-nav-links a:hover {
+    color: #0f766e;
+}
+
+/* Hero Banner */
+/* Hero stat tiles */
+/* Feature & Step Cards */
+.gg-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1.35rem 1.4rem;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    height: 100%;
+}
+
+.gg-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    border-color: #99f6e4;
+}
+
+.gg-card-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: #f0fdfa;
+    border: 1px solid #ccfbf1;
+    color: #0f766e;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.85rem;
+}
+
+.gg-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 0.45rem 0;
+}
+
+.gg-card p {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: #475569;
+    margin: 0;
+}
+
+/* Edge adds its own eye icon next to the one from Streamlit */
+input::-ms-reveal {
+    display: none;
+}
+
+/* "How GaitGuard Works": equal heights, and cards wrap instead of squeezing long words */
+.gg-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+}
+
+.gg-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: #0f766e;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.88rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Dashboard Header Banner */
+.gg-dash-header {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #0f766e;
+    border-radius: 12px;
+    padding: 1.15rem 1.4rem;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.gg-dash-title {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.gg-dash-subtitle {
+    font-size: 0.9rem;
+    color: #475569;
+    margin: 0.25rem 0 0 0;
+}
+
+/* Status Pills (paired with text, never color-only) */
+.gg-pill {
+    display: inline-block;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.gg-pill-normal {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.gg-pill-improving {
+    background: #dbeafe;
+    color: #1e40af;
+    border: 1px solid #93c5fd;
+}
+
+.gg-pill-mild {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fcd34d;
+}
+
+.gg-pill-attention {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+.gg-pill-sample {
+    background: #f1f5f9;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+}
+
+.gg-pill-live {
+    background: #ccfbf1;
+    color: #115e59;
+    border: 1px solid #5eead4;
+}
+
+/* Section Heading */
+.gg-section-head {
+    margin: 1.75rem 0 1rem 0;
+}
+
+.gg-section-kicker {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #0f766e;
+    margin-bottom: 0.25rem;
+}
+
+.gg-section-title {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+/* Footer */
+.gg-footer {
+    background: #0f172a;
+    color: #cbd5e1;
+    border-radius: 14px;
+    padding: 2rem 2rem 1.5rem 2rem;
+    margin-top: 2.5rem;
+}
+
+.gg-footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.gg-footer h4 {
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin: 0 0 0.6rem 0;
+}
+
+.gg-footer p, .gg-footer li {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: #94a3b8;
+    margin: 0;
+}
+
+.gg-footer-bottom {
+    border-top: 1px solid #1e293b;
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+/* Sidebar user card */
+.gg-sidebar-user {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 0.85rem 0.95rem;
+    margin: 0.5rem 0 0.85rem 0;
+}
+
+.gg-sidebar-user-name {
+    color: #f8fafc;
+    font-weight: 700;
+    font-size: 0.92rem;
+    margin: 0;
+}
+
+.gg-sidebar-user-role {
+    color: #5eead4;
+    font-weight: 600;
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 0.2rem;
+}
+
+/* Subtle polish on Streamlit bordered containers */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 12px;
+    transition: box-shadow 0.18s ease;
+}
+
+/* Platform Highlights */
+.gg-highlight {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(160deg, #ffffff 0%, #f0fdfa 100%);
+    border: 1px solid #ccfbf1;
+    border-radius: 14px;
+    padding: 1.25rem 1rem;
+    color: #0f172a;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+a.gg-highlight:hover, a.gg-highlight:focus-visible {
+    transform: translateY(-4px);
+    border-color: #0f766e;
+    box-shadow: 0 10px 24px rgba(15, 118, 110, 0.18);
+    text-decoration: none;
+}
+
+.gg-highlight-icon {
+    font-family: "Material Symbols Rounded";
+    font-size: 1.6rem;
+    line-height: 1;
+    width: 2.8rem;
+    height: 2.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #0f766e, #14b8a6);
+    color: #ffffff;
+}
+
+.gg-highlight h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0.9rem 0 0.3rem 0;
+    padding: 0;
+}
+
+.gg-highlight p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #475569;
+    margin: 0 0 0.9rem 0;
+}
+
+.gg-highlight-link {
+    margin-top: auto;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #0f766e;
+}
+
+/* Site name beside the sidebar logo */
+[data-testid="stSidebarHeader"] {
+    position: relative;
+}
+
+[data-testid="stSidebarHeader"]::after {
+    content: "GaitGuard";
+    position: absolute;
+    left: 2.2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #f8fafc;
+    pointer-events: none;
+}

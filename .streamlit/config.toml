@@ -1,0 +1,40 @@
+[server]
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EEF2F6"
+textColor = "#0F172A"
+linkColor = "#0284C7"
+borderColor = "#CBD5E1"
+codeBackgroundColor = "#EEF2F6"
+codeTextColor = "#0F172A"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap"
+baseRadius = "10px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.25rem"
+paddingBottom = "2.5rem"
+chartCategoricalColors = ["#0F766E", "#0284C7", "#6366F1", "#10B981", "#F59E0B", "#EF4444", "#64748B"]
+dataframeHeaderBackgroundColor = "#0F172A"
+dataframeHeaderTextColor = "#FFFFFF"
+dataframeBorderColor = "#CBD5E1"
+
+[theme.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+codeBackgroundColor = "#1E293B"
+codeTextColor = "#F8FAFC"
+borderColor = "#334155"
+primaryColor = "#14B8A6"
+linkColor = "#5EEAD4"
+paddingTop = "0.75rem"
+paddingBottom = "1.25rem"

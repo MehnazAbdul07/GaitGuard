@@ -226,3 +226,8 @@ __marimo__/
 data/
 db/
 models/*.task
+
+
+__pycache__/
+*.pyc
+.vscode/
